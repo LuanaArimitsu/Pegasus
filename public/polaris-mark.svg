@@ -1,0 +1,24 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="polaris-stroke" x1="18" y1="12" x2="78" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F7FA"/>
+      <stop offset="1" stop-color="#7FC8FF"/>
+    </linearGradient>
+    <radialGradient id="polaris-fill" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(48 48) rotate(90) scale(34)">
+      <stop stop-color="#17324A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#07111B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="polaris-glow" x="0" y="0" width="96" height="96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.498 0 0 0 0 0.784 0 0 0 0 1 0 0 0 0.28 0"/>
+    </filter>
+  </defs>
+  <circle cx="48" cy="48" r="37" stroke="url(#polaris-stroke)" stroke-opacity="0.32" stroke-width="2"/>
+  <circle cx="48" cy="48" r="29" fill="url(#polaris-fill)"/>
+  <g filter="url(#polaris-glow)">
+    <path d="M48 14L55.5 40.5L82 48L55.5 55.5L48 82L40.5 55.5L14 48L40.5 40.5L48 14Z" fill="url(#polaris-fill)"/>
+  </g>
+  <path d="M48 14L55.5 40.5L82 48L55.5 55.5L48 82L40.5 55.5L14 48L40.5 40.5L48 14Z" stroke="url(#polaris-stroke)" stroke-width="2.75" stroke-linejoin="round"/>
+  <path d="M48 24L52.5 43.5L72 48L52.5 52.5L48 72L43.5 52.5L24 48L43.5 43.5L48 24Z" fill="url(#polaris-stroke)" fill-opacity="0.22"/>
+  <circle cx="48" cy="12" r="4" fill="#F5F7FA"/>
+</svg>
